@@ -36,12 +36,13 @@ Which byedpi core each wrapper release bundles. The wrapper version is an indepe
 
 | Wrapper | byedpi core | bridgeABI |
 |---|---|---|
+| `v0.1.2` | `v0.17.3-38-gba53229` | 1 |
 | `v0.1.1` | `v0.17.3-38-gba53229` | 1 |
 | `v0.1.0` | `v0.17.3-38-gba53229` | 1 |
 
 ## What's inside the `.aar`
 
-- `libbyedpi.so` per ABI: byedpi compiled with `ANDROID_APP` shim. Exports four JNI entry points (`Java_io_github_oviron_libbyedpi_ByeDpi_native*`).
+- `libbyedpi.so` per ABI: byedpi compiled with `ANDROID_APP` shim. Exports five JNI entry points (`Java_io_github_oviron_libbyedpi_ByeDpi_native*`).
 - `classes.jar`: `ByeDpi` (lifecycle facade with `StateFlow`), `ByeDpiConfig` (opaque argv vector).
 
 The Kotlin facade depends on `kotlinx-coroutines-android` (the consumer's classpath must include it; it is declared as `implementation` here, so AGP will pick it up transitively).
@@ -59,7 +60,7 @@ Download the `.aar` once during your build and reference it as a file dependency
 
 ```kotlin
 // app/build.gradle.kts
-val byedpiVersion = "0.1.0"
+val byedpiVersion = "0.1.1"
 val byedpiAar = layout.buildDirectory.file("libs/libbyedpi-android-v$byedpiVersion.aar")
 
 val downloadByedpi = tasks.register("downloadByedpi") {

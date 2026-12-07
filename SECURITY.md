@@ -6,12 +6,11 @@ Only the latest minor release receives security updates. The whole library is AP
 
 ## Reporting a vulnerability
 
-For suspected security issues in this library or its bundled upstream (hufrea/byedpi), use one of:
+Report suspected security issues in this library or its bundled upstream (`hufrea/byedpi`) privately through **[GitHub Private Security Advisories](https://github.com/oviron/libbyedpi-android/security/advisories/new)**.
 
-1. **GitHub private security advisory**: [Report a vulnerability](https://github.com/oviron/libbyedpi-android/security/advisories/new)
-2. **Email**: awdonkin@gmail.com (PGP-encrypted preferred — public key at repo root: `oviron-signing.pub.asc`)
+**Please do not file public issues for security problems, and do not send RSA-4096 PGP-encrypted email.** The repository's OpenPGP key (`oviron-signing.pub.asc`) is intended for release artifact verification only.
 
-**Please do not file public issues for security problems.**
+If you cannot use GitHub Private Security Advisories, contact the maintainer (`@oviron` on GitHub) to coordinate an alternative private channel.
 
 ## Response SLA
 

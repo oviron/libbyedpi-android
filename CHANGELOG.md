@@ -7,6 +7,21 @@ Until v1.0 the public API is considered unstable.
 
 ## [Unreleased]
 
+## [0.1.2] — 2026-12-07
+
+### Added
+- `CONTRIBUTING.md` with DCO (`git commit -s`) requirement, local build/lint checks, and PR checklist.
+- `CODE_OF_CONDUCT.md` (Contributor Covenant).
+
+### Changed
+- `SECURITY.md`: made GitHub Private Security Advisories the primary vulnerability reporting channel and removed RSA-4096 PGP-encrypted email instructions.
+- `oviron-signing.pub.asc`: synced hardened OpenPGP public key (`4A94DA488A4C5033`) with AES-256 / SHA-512, SHA-384, SHA-256 preferences and explicit expiration.
+- `.github/workflows/ci.yml`: pinned all GitHub Actions to full 40-character commit SHAs and replaced `gitleaks-action` with a SHA-256-verified `gitleaks` binary step.
+- `README.md`: updated version matrix, Gradle snippet, and JNI entry point count.
+
+### Unchanged
+- `byedpi` core stays at submodule `v0.17.3-38-gba53229` (upstream master HEAD); `bridgeABI` (`1`) and the Kotlin facade are unchanged.
+
 ## [0.1.1] — 2026-06-02
 
 ### Added
